@@ -1,0 +1,2037 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>manual-acolhedor</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+<link rel="stylesheet" href="_sanitize.css">
+<link rel="stylesheet" href="_base.css">
+</head>
+
+<body>
+
+<div class="manual-paginas">
+
+
+
+
+<div class="title cover">
+<svg width="1040" height="720" viewbox="0 0 1040 720" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" overflow="hidden" preserveaspectratio="none">
+    <defs>
+        <clippath id="clip0">
+            <rect x="0" y="0" width="100%" height="100%"></rect>
+        </clippath>
+    </defs>
+    <g clip-path="url(#clip0)">
+        <rect x="0" y="0" width="1040" height="720" fill="none" fill-opacity="0"></rect>
+        <path d="M70-36C70-100.065 116.786-152 174.5-152 232.214-152 279-100.065 279-36 279 28.065 232.214 80 174.5 80 116.786 80 70 28.065 70-36Z" fill="#C7D09D" fill-rule="evenodd"></path>
+        <path d="M367-109C367-244.862 485.421-355 631.5-355 777.579-355 896-244.862 896-109 896 26.862 777.579 137 631.5 137 485.421 137 367 26.862 367-109Z" fill="#396348" fill-rule="evenodd"></path>
+        <path d="M698-19.5C698-177.73 826.27-306 984.5-306 1142.73-306 1271-177.73 1271-19.5 1271 138.73 1142.73 267 984.5 267 826.27 267 698 138.73 698-19.5Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+        <path d="M-349-54C-349-174.95-229.012-273-81-273 67.0123-273 187-174.95 187-54 187 66.9503 67.0123 165-81 165-229.012 165-349 66.9503-349-54Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+        <path d="M-308 830C-308 660.449-161.597 523 19 523 199.597 523 346 660.449 346 830 346 999.551 199.597 1137 19 1137-161.597 1137-308 999.551-308 830Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+    </g>
+</svg>
+
+<div class="top">
+
+</div>
+<div class="middle">
+<p>Manual do Sistema Acolhedor Complemento</p>
+</div>
+<div class="bottom">
+<p>Dezembro de 2026</p>
+<div class="logo">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img src="img/logos.png"></p>
+<figcaption>logos</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<hr>
+<div class="page-2col summary">
+<svg width="1040" height="720" viewbox="0 0 1040 720" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" overflow="hidden" preserveaspectratio="none">
+    <defs>
+        <clippath id="clip0">
+            <rect x="0" y="0" width="1040" height="720"></rect>
+        </clippath>
+    </defs>
+    <g clip-path="url(#clip0)">
+        <rect x="0" y="0" width="1040" height="720" fill="none" fill-opacity="0"></rect>
+        <path d="M520 0C520-54.1239 562.309-98 614.5-98 666.691-98 709-54.1239 709 0 709 54.1239 666.691 98 614.5 98 562.309 98 520 54.1239 520 0Z" fill="#C7D09D" fill-rule="evenodd"></path>
+        <path d="M549-78.5C549-192.547 658.019-285 792.5-285 926.981-285 1036-192.547 1036-78.5 1036 35.5468 926.981 128 792.5 128 658.019 128 549 35.5468 549-78.5Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+        <path d="M140 807C140 737.412 218.574 681 315.5 681 412.426 681 491 737.412 491 807 491 876.588 412.426 933 315.5 933 218.574 933 140 876.588 140 807Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+    </g>
+</svg>
+
+<h1 id="sumário">Sumário</h1>
+<p><strong><a href="#login-no-sistema">Login no sistema</a></strong> <span class="n">3</span></p>
+<ul>
+<li><p><a href="#acesso-com-o-login-de-rede">Acesso com o Login de rede</a> <span class="n">5</span></p></li>
+<li><p><a href="#acesso-com-o-login-govbr">Acesso com o Login gov.br</a> <span class="n">6</span></p></li>
+</ul>
+<p><strong><a href="#imigrante">Imigrante</a></strong> <span class="n">8</span></p>
+<ul>
+<li><p><a href="#lista-de-imigrantes">Lista de Imigrantes</a> <span class="n">9</span></p></li>
+<li><p><a href="#consultar-imigrante">Consultar Imigrante</a> <span class="n">10</span></p></li>
+<li><p><a href="#aba-registro-do-imigrante">Aba Registro do Imigrante</a> <span class="n">12</span></p></li>
+<li><p><a href="#aba-informações-adicionais">Aba Informações Adicionais</a> <span class="n">18</span></p></li>
+<li><p><a href="#aba-fotos">Aba Fotos</a> <span class="n">34</span></p></li>
+<li><p><a href="#aba-linha-do-tempo">Aba Linha do Tempo</a> <span class="n">36</span></p></li>
+</ul>
+<p><strong><a href="#processos">Processos</a></strong> <span class="n">37</span></p>
+<ul>
+<li><p><a href="#aba-dados-do-processo">Aba Dados do Processo</a> <span class="n">38</span></p></li>
+<li><p><a href="#aba-participantes">Aba Participantes</a> <span class="n">40</span></p></li>
+<li><p><a href="#aba-observações">Aba Observações</a> <span class="n">41</span></p></li>
+<li><p><a href="#aba-histórico">Aba Histórico</a> <span class="n">43</span></p></li>
+<li><p><a href="#aba-pendências">Aba Pendências</a> <span class="n">44</span></p></li>
+<li><p><a href="#tramitação-do-processo">Tramitação do processo</a> <span class="n">46</span></p></li>
+<li><p><a href="#consultar-processo">Consultar Processo</a> <span class="n">48</span></p></li>
+<li><p><a href="#processos-por-grau-de-dificuldade-de-resolução">Processos por grau de dificuldade de resolução</a> <span class="n">50</span></p></li>
+</ul>
+<p><strong><a href="#usuários-do-sistema">Usuários do Sistema</a></strong> <span class="n">52</span></p>
+<ul>
+<li><p><a href="#usuários-e-grupos">Usuários e Grupos</a> <span class="n">53</span></p></li>
+<li><p><a href="#cadastrar-usuário">Cadastrar Usuário</a> <span class="n">54</span></p></li>
+<li><p><a href="#editar-cadastro-de-usuário">Editar Cadastro de Usuário</a> <span class="n">56</span></p></li>
+<li><p><a href="#cadastre-se-no-acolhedor">Cadastre-se no Acolhedor</a> <span class="n">57</span></p></li>
+</ul>
+</div>
+<hr>
+<div class="title">
+<svg width="1040" height="720" viewbox="0 0 1040 720" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" overflow="hidden" preserveaspectratio="none">
+    <defs>
+        <clippath id="clip0">
+            <rect x="0" y="0" width="100%" height="100%"></rect>
+        </clippath>
+    </defs>
+    <g clip-path="url(#clip0)">
+        <rect x="0" y="0" width="1040" height="720" fill="none" fill-opacity="0"></rect>
+        <path d="M70-36C70-100.065 116.786-152 174.5-152 232.214-152 279-100.065 279-36 279 28.065 232.214 80 174.5 80 116.786 80 70 28.065 70-36Z" fill="#C7D09D" fill-rule="evenodd"></path>
+        <path d="M367-109C367-244.862 485.421-355 631.5-355 777.579-355 896-244.862 896-109 896 26.862 777.579 137 631.5 137 485.421 137 367 26.862 367-109Z" fill="#396348" fill-rule="evenodd"></path>
+        <path d="M698-19.5C698-177.73 826.27-306 984.5-306 1142.73-306 1271-177.73 1271-19.5 1271 138.73 1142.73 267 984.5 267 826.27 267 698 138.73 698-19.5Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+        <path d="M-349-54C-349-174.95-229.012-273-81-273 67.0123-273 187-174.95 187-54 187 66.9503 67.0123 165-81 165-229.012 165-349 66.9503-349-54Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+        <path d="M117 868.5C117 737.885 232.958 632 376 632 519.042 632 635 737.885 635 868.5 635 999.115 519.042 1105 376 1105 232.958 1105 117 999.115 117 868.5Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+    </g>
+</svg>
+
+<div class="top">
+
+</div>
+<section id="login-no-sistema" class="middle">
+<h1>Login no sistema</h1>
+</section>
+<div class="bottom">
+
+</div>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Login no sistema</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p><img src="img/acolhedor_01.png"></p>
+<p>O <em>login</em> do sistema é realizado por meio do login de rede do MDS ou das contas ouro ou prata do sistema gov.br na url <a href="https://acolhedor.mds.redes.unb.br/">https://acolhedor.mds.redes.unb.br/</a></p>
+<p>Ao acionar a opção Entrar com o gov.br ou MDS, o sistema apresenta a tela de login.</p>
+<p><img src="img/acolhedor_02.png"></p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Login no sistema</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h2 id="acesso-com-o-login-de-rede">Acesso com o Login de rede</h2>
+<p>O login de rede é concedido aos colaboradores internos do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome.</p>
+<p>Informe o <kbd>1</kbd> usuário de rede, <kbd>2</kbd> senha e acione a opção <kbd>3</kbd> Entrar com usuário de rede MDS.</p>
+<p>Ao <kbd>5</kbd> autorizar o uso dos dados pessoais, o sistema apresenta a <kbd>6</kbd> tela inicial do Sistema Acolhedor.</p>
+<p><img src="img/acolhedor_03.png"></p>
+<p>Do lado esquerdo da tela, você pode visualizar o <kbd>7</kbd> menu e submenu(s) compatíveis com o <kbd>8</kbd> perfil atribuído.</p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Login no sistema</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h2 id="acesso-com-o-login-govbr">Acesso com o Login gov.br</h2>
+<p>A conta é gratuita e permite a identificação do usuário para acessar serviços digitais do governo federal.</p>
+<p><img src="img/acolhedor_04.png"></p>
+<p><kbd>2</kbd> Após informar o acesso por meio da conta gov.br, na tela do <kbd>3</kbd> <em>login</em> gov.br, informe o número do CPF (número pessoal e único de 11 dígitos), senha e acione a opção <kbd>4</kbd> Continuar.</p>
+<p><strong>Validação em duas etapas:</strong> Se ativada, insira o código enviado por e-mail ou SMS.</p>
+<p>O sistema apresenta a tela Autorização de uso de dados pessoais:</p>
+<p><em>(Permanece a tela de autorização de uso de dados pessoais apresentada anteriormente.)</em></p>
+<p>Ao <kbd>5</kbd> autorizar o uso dos dados pessoais, o sistema apresenta a <kbd>6</kbd> tela inicial do Sistema Acolhedor.</p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Login no sistema</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p><img src="img/acolhedor_05.png"></p>
+<p>Do lado esquerdo da tela, você pode visualizar o <kbd>7</kbd> menu e submenu(s) compatíveis com o <kbd>8</kbd> perfil atribuído.</p>
+</div>
+<hr>
+<div class="title">
+<svg width="1040" height="720" viewbox="0 0 1040 720" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" overflow="hidden" preserveaspectratio="none">
+    <defs>
+        <clippath id="clip0">
+            <rect x="0" y="0" width="100%" height="100%"></rect>
+        </clippath>
+    </defs>
+    <g clip-path="url(#clip0)">
+        <rect x="0" y="0" width="1040" height="720" fill="none" fill-opacity="0"></rect>
+        <path d="M70-36C70-100.065 116.786-152 174.5-152 232.214-152 279-100.065 279-36 279 28.065 232.214 80 174.5 80 116.786 80 70 28.065 70-36Z" fill="#C7D09D" fill-rule="evenodd"></path>
+        <path d="M367-109C367-244.862 485.421-355 631.5-355 777.579-355 896-244.862 896-109 896 26.862 777.579 137 631.5 137 485.421 137 367 26.862 367-109Z" fill="#396348" fill-rule="evenodd"></path>
+        <path d="M698-19.5C698-177.73 826.27-306 984.5-306 1142.73-306 1271-177.73 1271-19.5 1271 138.73 1142.73 267 984.5 267 826.27 267 698 138.73 698-19.5Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+        <path d="M-349-54C-349-174.95-229.012-273-81-273 67.0123-273 187-174.95 187-54 187 66.9503 67.0123 165-81 165-229.012 165-349 66.9503-349-54Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+        <path d="M117 868.5C117 737.885 232.958 632 376 632 519.042 632 635 737.885 635 868.5 635 999.115 519.042 1105 376 1105 232.958 1105 117 999.115 117 868.5Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+    </g>
+</svg>
+
+<div class="top">
+
+</div>
+<section id="imigrante" class="middle">
+<h1>Imigrante</h1>
+</section>
+<div class="bottom">
+
+</div>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h2 id="lista-de-imigrantes">Lista de Imigrantes</h2>
+<p>Para <strong>consultar o cadastro do Imigrante</strong>, acione o menu Imigrante e o submenu Lista ou as opções Início e Listar no menu suspenso do lado direito.</p>
+<p><img src="img/acolhedor_06.png"></p>
+<p>A lista de Imigrantes Cadastrados apresenta as informações:</p>
+<ul>
+<li><p><strong>Registro</strong> – coluna que informa o número de cadastro do imigrante gerado automaticamente pelo sistema;</p></li>
+<li><p><strong>CPF</strong> – coluna que informa o número do CPF do imigrante (se disponível);</p></li>
+<li><p><strong>Status da documentação</strong> - coluna que informa o status da documentação do imigrante;</p></li>
+<li><p><strong>Nome</strong> – coluna que informa o nome completo do imigrante;</p></li>
+<li><p><strong>Data de nascimento</strong> – coluna que informa a data de nascimento do imigrante;</p></li>
+<li><p><strong>Estado civil</strong> – coluna que informa o estado civil informado no cadastro;</p></li>
+<li><p><strong>Sexo</strong> – coluna que informa o sexo do imigrante;</p></li>
+<li><p><strong>Etnia</strong> – coluna que informa o grupo étnico ao qual o imigrante pertence;</p></li>
+<li><p><strong>Situação de abrigamento</strong> – coluna que informa a condição atual de moradia ou abrigo do imigrante;</p></li>
+<li><p><strong>Atualização</strong> –– coluna que informa a data da última atualização do cadastro;</p></li>
+<li><p><strong>Ações</strong> – coluna que apresenta as opções:</p>
+<ul>
+<li><strong>Abrir</strong> - opção que, ao ser acionada, apresenta o cadastro do imigrante para edição.</li>
+</ul></li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h2 id="consultar-imigrante">Consultar Imigrante</h2>
+<p>Para <strong>refinar a lista de resultados</strong>, clique na opção Busca no menu suspenso. O sistema abrirá os filtros de pesquisa, permitindo uma busca mais direcionada.</p>
+<p><img src="img/acolhedor_07.png"></p>
+<p>Preencha os campos conforme as informações que deseja consultar:</p>
+<ul>
+<li><p><strong>CPF –</strong> campo para filtrar por número de CPF;</p></li>
+<li><p><strong>Nome –</strong> campo para filtrar por nome completo ou parcial;</p></li>
+<li><p><strong>Naturalidade –</strong> campo para filtrar por país ou cidade de origem;</p></li>
+<li><p><strong>Idade inicial / final –</strong> campo para filtrar por faixa etária;</p></li>
+<li><p><strong>Estado civil –</strong> campo para filtrar por estado civil;</p></li>
+<li><p><strong>Sexo –</strong> campo para filtrar pelo sexo do imigrante;</p></li>
+<li><p><strong>Escolaridade –</strong> campo para filtrar por nível de instrução. As opções são:</p>
+<ul>
+<li>Feminino;</li>
+<li>Masculino.</li>
+</ul></li>
+<li><p><strong>Profissão –</strong> campo para filtrar por ocupação;</p></li>
+<li><p><strong>Necessidade especial –</strong> campo para filtrar por imigrante com deficiência ou necessidades específicas;</p></li>
+<li><p><strong>Documentado / Indocumentado –</strong> campo para filtrar por situação documental. As situações são:</p>
+<ul>
+<li>Documentado;</li>
+<li>Indocumentado.</li>
+</ul></li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<ul>
+<li><p><strong>Situação de abrigamento / moradia –</strong> campo para filtrar por situação da moradia ou abrigo. As situações são:</p>
+<ul>
+<li>Não interiorizado;</li>
+<li>Não informado;</li>
+<li>Abrigado;</li>
+<li>Alojado;</li>
+<li>Casa alugada;</li>
+<li>Imigrante não localizado;</li>
+<li>Interiorizado;</li>
+<li>Local cedido;</li>
+<li>Não abrigado;</li>
+<li>Ocupação espontânea;</li>
+<li>Sem informação.</li>
+</ul></li>
+<li><p><strong>Abrigo –</strong> campo para filtrar por tipo de moradia ou abrigo. As opções são apresentadas de acordo com a situação informada;</p></li>
+<li><p><strong>Benefício recebido –</strong> campo para filtrar por imigrante que recebe benefícios sociais;</p></li>
+<li><p><strong>Gestante –</strong> campo para filtrar por imigrante gestante. As opções são:</p>
+<ul>
+<li>Sim;</li>
+<li>Não;</li>
+<li>Não declarado.</li>
+</ul></li>
+<li><p><strong>Lactante –</strong> campo para filtrar por imigrante lactante. As opções são:</p>
+<ul>
+<li>Sim;</li>
+<li>Não;</li>
+<li>Não declarado.</li>
+</ul></li>
+<li><p><strong>Menor desacompanhado –</strong> campo para filtrar por menor desacompanhado. As opções são:</p>
+<ul>
+<li>Sim;</li>
+<li>Não;</li>
+<li>Não declarado.</li>
+</ul></li>
+<li><p><strong>Indígena / Não indígena –</strong> campo para filtrar por imigrante indígena;</p></li>
+<li><p><strong>Situação familiar (caso menor) –</strong> campo para filtrar por situação familiar de menores de idade. As opções são:</p>
+<ul>
+<li>Criança ou adolescente desacompanhada;</li>
+<li>Criança ou adolescente separado;</li>
+<li>Criança com representante legal;</li>
+<li>Não informada.</li>
+</ul></li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<ul>
+<li><p><strong>Cancelar</strong> – opção que, ao ser acionada, realiza a busca do(s) cadastro(s) do(s) imigrante(s), de acordo com o(s) parâmetro(s) informado(s).</p></li>
+<li><p><strong>Limpar</strong> – opção que, ao ser acionada, limpa as informações preenchidas e permanece na mesma tela.</p></li>
+</ul>
+<p>Quanto mais específicos forem os filtros aplicados, mais precisos e rápidos serão os resultados exibidos na consulta.</p>
+<h2 id="aba-registro-do-imigrante">Aba Registro do Imigrante</h2>
+<p>Para <strong>cadastrar o imigrante</strong>, acione o menu Imigrante e o submenu Cadastrar ou a opção Novo no menu suspenso do lado direito.</p>
+<p>A tela <strong>Cadastrar Imigrante</strong> apresenta abas com campos agrupados em e seções para facilitar o preenchimento das informações.</p>
+<p><img src="img/acolhedor_08.png"></p>
+<h3 id="registro-do-imigrante">Registro do Imigrante</h3>
+<h3 id="dados-iniciais">Dados Iniciais</h3>
+<ul>
+<li><p><strong>CPF</strong> – campo para informar o CPF do imigrante;</p></li>
+<li><p><strong>Nome</strong> – campo para informar o nome do imigrante; <em>(campo obrigatório)</em></p></li>
+<li><p><strong>Sobrenome</strong> – campo para informar o sobrenome do imigrante; <em>(campo obrigatório)</em></p></li>
+<li><p><strong>Data de nascimento</strong> – campo para informar a data de nascimento do imigrante; <em>(campo obrigatório)</em></p></li>
+<li><p><strong>Estado civil</strong> – campo para informar o estado civil do imigrante;</p></li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<ul>
+<li><p><strong>Cédula (país de origem)</strong> – campo para informar o número do documento de identificação emitido no país de origem;</p></li>
+<li><p><strong>Sexo</strong> – campo para informar o sexo do imigrante; <em>(campo obrigatório)</em></p>
+<ul>
+<li>Masculino;</li>
+<li>Feminino.</li>
+</ul></li>
+<li><p><strong>Identidade de gênero</strong> – campo para informar a identidade de gênero do imigrante; (se aplicável)</p>
+<ul>
+<li>Sem informação;</li>
+<li>Cisgênero;</li>
+<li>Transgênero;</li>
+<li>Não-Binário.</li>
+</ul></li>
+<li><p><strong>Nome da mãe</strong> – campo para informar o nome completo da mãe do imigrante; <em>(campo obrigatório)</em></p></li>
+<li><p><strong>Naturalidade</strong> – campo para informar o país de nascimento do imigrante; <em>(campo obrigatório)</em></p></li>
+<li><p><strong>Etnia</strong> – campo para informar a etnia do imigrante; (<em>campo obrigatório)</em></p></li>
+<li><p><strong>Situação de abrigamento</strong> – campo para informar a situação do abrigamento do imigrante; <em>(campo obrigatório)</em></p></li>
+<li><p><strong>Abrigo / Situação</strong> – campo para informar o tipo de abrigo; <em>(campo obrigatório)</em></p></li>
+<li><p><strong>Data de entrada no abrigo</strong> – campo para informar a data em que o imigrante foi acolhido;</p></li>
+<li><p><strong>Endereço adicional</strong> – campo para informar o endereço de residencial atual do imigrante;</p></li>
+<li><p><strong>Local de registro</strong> – campo para informar o local de preenchimento do cadastro.</p></li>
+</ul>
+<p><img src="img/acolhedor_09.png"></p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p><img src="img/acolhedor_10.png"></p>
+<h3 id="dados-complementares">Dados Complementares</h3>
+<ul>
+<li><p><strong>Tipo de membro familiar</strong> – campo para informar o grau de parentesco com o ponto focal da família;</p></li>
+<li><p><strong>Ponto focal</strong> – campo para informar o nome do responsável ou representante da família;</p></li>
+<li><p><strong>Nº CadÚnico</strong> – campo para informar o número do Cadastro Único do imigrante, se houver;</p></li>
+<li><p><strong>Condição no Brasil</strong> – campo para informar a situação migratória (refúgio, residência temporária, etc.) do imigrante;</p></li>
+<li><p><strong>Documento migratório</strong> – campo para informar o tipo de documento apresentado pelo imigrante;</p></li>
+<li><p><strong>Número do documento migratório</strong> – campo para informar o número do documento migratório do imigrante;</p></li>
+<li><p><strong>Validade do documento migratório</strong> – campo para informar a data de validade do documento migratório do imigrante;</p></li>
+<li><p><strong>Telefone principal</strong> – campo para informar o número de telefone principal para contato;</p></li>
+<li><p><strong>Telefone secundário</strong> – campo para informar o número de telefone alternativo;</p></li>
+<li><p><strong>E-mail</strong> – campo para informar o endereço de e-mail do imigrante.</p></li>
+</ul>
+<h3 id="grupo-familiar">Grupo Familiar</h3>
+<p>Nessa seção, podem ser incluídas as informações dos familiares vinculados ao imigrante cadastrado, permitindo acompanhar a composição familiar e vínculos de parentesco.</p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p><img src="img/acolhedor_11.png"></p>
+<h3 id="outras-informações">Outras Informações</h3>
+<ul>
+<li><p><strong>País de origem (último local de passagem)</strong> – campo para informar o país de origem do imigrante;</p></li>
+<li><p><strong>Cidade de origem (última cidade de passagem)</strong> – campo para informar a cidade de origem do imigrante;</p></li>
+<li><p><strong>Data de chegada ao Brasil</strong> – campo para informar a data de entrada no Brasil;</p></li>
+<li><p><strong>Província de origem</strong> – campo para informar a província ou estado de origem do imigrante;</p></li>
+<li><p><strong>Possui CNH</strong> – campo para informar se o imigrante possui carteira de motorista;</p>
+<ul>
+<li>Não declarado;</li>
+<li>Sim;</li>
+<li>Não.</li>
+</ul></li>
+<li><p><strong>Possui Carteira de Trabalho (CTPS)</strong> – campo para informar se o imigrante possui carteira de trabalho;</p>
+<ul>
+<li>Não declarado;</li>
+<li>Sim;</li>
+<li>Não.</li>
+</ul></li>
+<li><p><strong>Nº de Registro do SUS</strong> – campo para informar o número do cartão de saúde;</p></li>
+<li><p><strong>Raça</strong> – campo para informar a raça do imigrante. As opções são:</p>
+<ul>
+<li>Branca;</li>
+<li>Preta;</li>
+<li>Parda;</li>
+<li>Amarela;</li>
+<li>Indígena.</li>
+</ul></li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<ul>
+<li><p><strong>Renda familiar</strong> – campo para informar a renda total da família do imigrante;</p></li>
+<li><p><strong>Grávida</strong> – campo para informar se a imigrante está gravida. As opções são:</p>
+<ul>
+<li>Não declarado;</li>
+<li>Sim;</li>
+<li>Não.</li>
+</ul></li>
+<li><p><strong>Lactante</strong> – campo para informar se a imigrante está em período de amamentação;</p>
+<ul>
+<li>Não declarado;</li>
+<li>Sim;</li>
+<li>Não.</li>
+</ul></li>
+<li><p><strong>Matriculado em escola (se menor)</strong> – campo para informar se o imigrante menor de idade está matriculado na escola;</p></li>
+<li><p><strong>Situação familiar</strong> – campo para informar a situação familiar do imigrante;</p>
+<ul>
+<li>Não informar;</li>
+<li>Criança ou adolescente separado;</li>
+<li>Criança ou adolescente desacompanhado;</li>
+<li>Criança com representante legal.</li>
+</ul></li>
+<li><p><strong>Comprovação documental de parentesco</strong> – campo para informar a comprovação do documento de vínculo familiar com o ponto focal.</p>
+<ul>
+<li>Não informado;</li>
+<li>Sim;</li>
+<li>Não.</li>
+</ul></li>
+</ul>
+<p><img src="img/acolhedor_12.png"></p>
+<h3 id="escolaridade">Escolaridade</h3>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<ul>
+<li><p><strong>Escolaridade</strong> – campo para informar o grau de escolaridade do imigrante;</p></li>
+<li><p><strong>Curso</strong> – campo para informar o curso realizado pelo imigrante;</p></li>
+<li><p><strong>Instituição</strong> - campo para informar a instituição de ensino;</p></li>
+<li><p><strong>Ano conclusão</strong> - campo para informar o ano de conclusão;</p></li>
+</ul>
+<p><img src="img/acolhedor_13.png"></p>
+<h3 id="consentimento">Consentimento</h3>
+<p>Termo de consentimento para aceite do imigrante.</p>
+<h3 id="ações-disponíveis">Ações Disponíveis</h3>
+<ul>
+<li><p><strong>Salvar</strong> – opção que, ao ser acionada, valida as informações preenchidas e <strong>salva o cadastro</strong>.</p></li>
+<li><p><strong>Cancelar</strong> – opção que, ao ser acionada, cancela a ação e permanece na mesma tela.</p></li>
+</ul>
+<p><strong>Atualizado por</strong> - campo que informo o responsável pelo cadastro ou atualização do cadastro.</p>
+<p><strong>Última atualização</strong> - campo que informa a data do cadastro ou a data da última atualização.</p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h2 id="aba-informações-adicionais">Aba Informações Adicionais</h2>
+<h3 id="profissão">Profissão</h3>
+<p>Na aba <strong>Informações adicionais</strong>, acesse o bloco <strong>Profissão</strong> para visualizar e gerenciar as profissões vinculadas ao imigrante.</p>
+<p><img src="img/acolhedor_14.png"></p>
+<p>O bloco apresenta uma lista com as experiências profissionais cadastradas, contendo:</p>
+<ul>
+<li><p><strong>Profissão</strong> – coluna que informa a profissão ou experiência do imigrante.</p></li>
+<li><p><strong>Ações</strong> – coluna que apresenta as opções:</p>
+<ul>
+<li><strong>Exclusão</strong> - opção que, ao ser acionada, exclui o registro da lista.</li>
+</ul></li>
+</ul>
+<h3 id="cadastrar-profissão">Cadastrar profissão</h3>
+<p>Para <strong>adicionar</strong> uma nova profissão ou experiência ao cadastro do imigrante, acione a opção <strong>Cadastrar Profissões.</strong></p>
+<p>Na modal <strong>Formulário</strong>, será exibido o campo:</p>
+<ul>
+<li><p><strong>Profissão</strong> – campo para informar a profissão ou experiência do imigrante.</p></li>
+<li><p><strong>Enviar</strong> – opção que ao ser acionada, válida as informações preenchidas e conclui o cadastro.</p></li>
+<li><p><strong>Fechar</strong> – opção que ao ser acionada, fecha a modal sem salvar as informações inseridas, retornando o foco para à lista.</p></li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h3 id="excluir-registro">Excluir registro</h3>
+<p>Para <strong>excluir</strong> um registro listado, acesse a opção <strong>Excluir</strong>, disponível na coluna <strong>Ações</strong>.</p>
+<p>O sistema exibirá a mensagem:</p>
+<p><em>“Confirma a exclusão do registro? Essa operação não poderá ser desfeita.”</em></p>
+<p>Com as opções disponíveis:</p>
+<ul>
+<li><p><strong>OK</strong> – opção que ao ser acionada, confirma a exclusão do registro;</p></li>
+<li><p><strong>Cancelar</strong> – opção que ao ser acionada, cancela a operação e mantém o registro cadastrado.</p></li>
+</ul>
+<h3 id="necessidades-especiais">Necessidades Especiais</h3>
+<p>Na aba <strong>Informações adicionais</strong>, acesse o bloco <strong>Necessidades Especiais</strong> para visualizar e gerenciar as profissões vinculadas ao imigrante.</p>
+<p><img src="img/acolhedor_15.png"></p>
+<p>O bloco apresenta uma lista com as experiências profissionais cadastradas, contendo:</p>
+<ul>
+<li><p><strong>Necessidade</strong> – informa a profissão ou experiência do imigrante.</p></li>
+<li><p><strong>Ações</strong> – coluna que apresenta as opções:</p>
+<ul>
+<li><strong>Exclusão</strong> - opção que, ao ser acionada, exclui o registro da lista.</li>
+</ul></li>
+</ul>
+<h3 id="cadastrar-necessidade-especial">Cadastrar Necessidade Especial</h3>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p>Para <strong>adicionar</strong> uma nova necessidade especial ao cadastro do imigrante, acione a opção <strong>Cadastrar Necessidade Especial.</strong></p>
+<p><img src="img/acolhedor_16.png"></p>
+<p>A modal <strong>Cadastro de Necessidade Especial</strong>, será exibido o campo:</p>
+<ul>
+<li><p><strong>Necessidade Especial</strong> – informe a necessidade especial do imigrante.</p></li>
+<li><p><strong>Enviar</strong> – opção que ao ser acionada, válida as informações preenchidas e conclui o cadastro.</p></li>
+<li><p><strong>Fechar</strong> – opção que ao ser acionada, fecha a modal sem salvar as informações inseridas, retornando o foco para à lista.</p></li>
+</ul>
+<h3 id="excluir-registro-1">Excluir registro</h3>
+<p>Para <strong>excluir</strong> um registro listado, acesse a opção <strong>Excluir</strong>, disponível na coluna <strong>Ações</strong>.</p>
+<p>O sistema exibirá a mensagem:</p>
+<p><em>“Confirma a exclusão do registro? Essa operação não poderá ser desfeita.”</em></p>
+<p>Com as opções disponíveis:</p>
+<ul>
+<li><p><strong>OK</strong> – opção que ao ser acionada, confirma a exclusão do registro;</p></li>
+<li><p><strong>Cancelar</strong> – opção que ao ser acionada, cancela a operação e mantém o registro cadastrado.</p></li>
+</ul>
+<h3 id="escolaridade-1">Escolaridade</h3>
+<p>Na aba <strong>Informações adicionais</strong>, acesse o bloco <strong>Escolaridade</strong> para visualizar e gerenciar a escolaridade ou curso vinculado ao imigrante.</p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p><img src="img/acolhedor_17.png"></p>
+<p>O bloco apresenta uma lista com a(s) escolaridade(s) cadastrada(s), contendo:</p>
+<ul>
+<li><p><strong>Nível</strong> – informa o nível de escolaridade ou curso do imigrante;</p></li>
+<li><p><strong>Curso</strong> – informa a escolaridade ou curso;</p></li>
+<li><p><strong>Instituição</strong> – informa o nome da instituição de ensino;</p></li>
+<li><p><strong>Conclusão</strong> – informa o ano de conclusão da escolaridade ou curso;</p></li>
+<li><p><strong>Ações</strong> – coluna que apresenta as opções:</p>
+<ul>
+<li><strong>Exclusão</strong> - opção que, ao ser acionada, exclui o registro da lista.</li>
+</ul></li>
+</ul>
+<h3 id="cadastrar-escolaridade">Cadastrar Escolaridade</h3>
+<p>Para <strong>adicionar</strong> uma nova escolaridade ao cadastro do imigrante, acione a opção <strong>Cadastrar Escolaridade.</strong></p>
+<p><img src="img/acolhedor_18.png"></p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p>Na modal <strong>Formulário</strong>, será exibido o campo:</p>
+<ul>
+<li><p><strong>Escolaridade</strong> – informe a escolaridade;</p></li>
+<li><p><strong>Curso</strong> – informe o curso;</p></li>
+<li><p><strong>Instituição</strong> – informe o nome da instituição de ensino;</p></li>
+<li><p><strong>Ano conclusão</strong> – informe o ano de conclusão.</p></li>
+</ul>
+<p>Ao final do preenchimento, utilize uma das opções abaixo:</p>
+<ul>
+<li><p><strong>Enviar</strong> – opção que ao ser acionada, válida as informações preenchidas e conclui o cadastro.</p></li>
+<li><p><strong>Fechar</strong> – opção que ao ser acionada, fecha a modal sem salvar as informações inseridas, retornando o foco para à lista.</p></li>
+</ul>
+<h3 id="excluir-registro-2">Excluir registro</h3>
+<p>Para <strong>excluir</strong> um registro listado, acesse a opção <strong>Excluir</strong>, disponível na coluna <strong>Ações</strong>.</p>
+<p>O sistema exibirá a mensagem:</p>
+<p><em>“Confirma a exclusão do registro? Essa operação não poderá ser desfeita.”</em></p>
+<p>Com as opções disponíveis:</p>
+<ul>
+<li><p><strong>OK</strong> – opção que ao ser acionada, confirma a exclusão do registro;</p></li>
+<li><p><strong>Cancelar</strong> – opção que ao ser acionada, cancela a operação e mantém o registro cadastrado.</p></li>
+</ul>
+<h3 id="vacinas">Vacinas</h3>
+<p>Na aba <strong>Informações adicionais</strong>, acesse o bloco <strong>Vacinas</strong> para visualizar e gerenciar a(s) vacinas registradas para o imigrante.</p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p><img src="img/acolhedor_19.png"></p>
+<p>O bloco apresenta uma lista com a(s) escolaridade(s) cadastrada(s), contendo:</p>
+<ul>
+<li><p><strong>Vacina</strong> – informa a vacina recebida pelo imigrante;</p></li>
+<li><p><strong>Lote</strong> – informa o lote da vacina;</p></li>
+<li><p><strong>Ministrada em</strong> – informa a data em que a vacina foi recebida;</p></li>
+<li><p><strong>Dose</strong> – informa a dose recebida;</p></li>
+<li><p><strong>Local</strong> – informa o local em que a vacina foi ministrada;</p></li>
+<li><p><strong>Ações</strong> – coluna que apresenta as opções:</p>
+<ul>
+<li><strong>Exclusão</strong> - opção que, ao ser acionada, exclui o registro da lista.</li>
+</ul></li>
+</ul>
+<h3 id="cadastrar-vacina">Cadastrar Vacina</h3>
+<p>Para <strong>adicionar</strong> uma nova vacina ao cadastro do imigrante, acione a opção <strong>Cadastrar Vacinas.</strong></p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p><img src="img/acolhedor_20.png"></p>
+<p>Na modal <strong>Vacina</strong>, será exibido os campos:</p>
+<ul>
+<li><p><strong>Vacina</strong> – informe a escolaridade;</p></li>
+<li><p><strong>Lote</strong> – informe o curso;</p></li>
+<li><p><strong>Dose</strong> – informe a dose recebida;</p></li>
+<li><p><strong>Data ministrada</strong> – informe a data em que a dose foi ministrada;</p></li>
+<li><p><strong>Local</strong> – informe o local onde a vacina foi realizada.</p></li>
+<li><p><strong>Enviar</strong> – opção que ao ser acionada, válida as informações preenchidas e conclui o cadastro.</p></li>
+<li><p><strong>Fechar</strong> – opção que ao ser acionada, fecha a modal sem salvar as informações inseridas, retornando o foco para à lista.</p></li>
+</ul>
+<h3 id="excluir-registro-3">Excluir registro</h3>
+<p>Para <strong>excluir</strong> um registro listado, acesse a opção <strong>Excluir</strong>, disponível na coluna <strong>Ações</strong>.</p>
+<p>O sistema exibirá a mensagem:</p>
+<p><em>“Confirma a exclusão do registro? Essa operação não poderá ser desfeita.”</em></p>
+<p>Com as opções disponíveis:</p>
+<ul>
+<li><p><strong>OK</strong> – opção que ao ser acionada, confirma a exclusão do registro;</p></li>
+<li><p><strong>Cancelar</strong> – opção que ao ser acionada, cancela a operação e mantém o registro cadastrado.</p></li>
+</ul>
+<h3 id="qualificação">Qualificação</h3>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p>Na aba <strong>Informações adicionais</strong>, acesse o bloco <strong>Qualificação</strong> para visualizar e gerenciar a (s) qualificação(ões) registrada(s) para o imigrante.</p>
+<p><img src="img/acolhedor_21.png"></p>
+<p>O bloco apresenta uma lista com a(s) qualificação(ões) cadastrada(s), contendo:</p>
+<ul>
+<li><p><strong>Qualificação</strong> – informa a escolaridade ou curso do imigrante;</p></li>
+<li><p><strong>Instituição</strong> – informa a escolaridade ou curso do imigrante;</p></li>
+<li><p><strong>Ações</strong> – coluna que apresenta as opções:</p>
+<ul>
+<li><strong>Exclusão</strong> - opção que, ao ser acionada, exclui o registro da lista.</li>
+</ul></li>
+</ul>
+<h3 id="cadastrar-qualificação">Cadastrar Qualificação</h3>
+<p>Para <strong>adicionar</strong> uma nova qualificação ao cadastro do imigrante, acione a opção <strong>Cadastrar Qualificação.</strong></p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p><img src="img/acolhedor_22.png"></p>
+<p>Na modal <strong>Formulário</strong>, será exibido o campo:</p>
+<ul>
+<li><p><strong>Curso</strong> – informe o curso/ qualificação;</p></li>
+<li><p><strong>Instituição</strong> – informe o nome da instituição de ensino;</p></li>
+<li><p><strong>Enviar</strong> – opção que ao ser acionada, válida as informações preenchidas e conclui o cadastro.</p></li>
+<li><p><strong>Fechar</strong> – opção que ao ser acionada, fecha a modal sem salvar as informações inseridas, retornando o foco para à lista.</p></li>
+</ul>
+<h3 id="excluir-registro-4">Excluir registro</h3>
+<p>Para <strong>excluir</strong> um registro listado, acesse a opção <strong>Excluir</strong>, disponível na coluna <strong>Ações</strong>.</p>
+<p>O sistema exibirá a mensagem:</p>
+<p><em>“Confirma a exclusão do registro? Essa operação não poderá ser desfeita.”</em></p>
+<p>As opções disponíveis são:</p>
+<ul>
+<li><p><strong>OK</strong> – opção que ao ser acionada, confirma a exclusão do registro;</p></li>
+<li><p><strong>Cancelar</strong> – opção que ao ser acionada, cancela a operação e mantém o registro cadastrado.</p></li>
+</ul>
+<h3 id="experiência-profissional">Experiência Profissional</h3>
+<p>Na aba <strong>Informações adicionais</strong>, acesse o bloco <strong>Experiência Profissional</strong> para visualizar e gerenciar a(s) experiência(s) profissional(is) registrada(s) para o imigrante.</p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p><img src="img/acolhedor_23.png"></p>
+<p>O bloco apresenta uma lista com a(s) experiência(s) cadastrada(s), contendo:</p>
+<ul>
+<li><p><strong>Profissão</strong> – informa a profissão/ experiência do imigrante;</p></li>
+<li><p><strong>Período</strong> – informa o período da atividade;</p></li>
+<li><p><strong>Local</strong> – informa o nome do estabelecimento em que a atividade foi realizada;</p></li>
+<li><p><strong>Ações</strong> – coluna que apresenta as opções:</p>
+<ul>
+<li><strong>Exclusão</strong> - opção que, ao ser acionada, exclui o registro da lista.</li>
+</ul></li>
+</ul>
+<h3 id="cadastrar-experiência">Cadastrar Experiência</h3>
+<p>Para <strong>adicionar</strong> uma nova profissão/ experiencia ao cadastro do imigrante, acione a opção <strong>Cadastrar Experiência Profissional.</strong></p>
+<p><img src="img/acolhedor_24.png"></p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p>Na modal <strong>Formulário</strong>, será exibido o campo:</p>
+<ul>
+<li><p><strong>Profissão desempenhada</strong> – informe a atividade desempenhada;</p></li>
+<li><p><strong>Período</strong> – informe o período em que a atividade foi desempenhada;</p></li>
+<li><p><strong>Local que trabalhou</strong> – informe o nome do estabelecimento em que a atividade foi desempenhada.</p></li>
+<li><p><strong>Enviar</strong> – opção que ao ser acionada, válida as informações preenchidas e conclui o cadastro.</p></li>
+<li><p><strong>Fechar</strong> – opção que ao ser acionada, fecha a modal sem salvar as informações inseridas, retornando o foco para à lista.</p></li>
+</ul>
+<h3 id="excluir-registro-5">Excluir registro</h3>
+<p>Para <strong>excluir</strong> um registro listado, acesse a opção <strong>Excluir</strong>, disponível na coluna <strong>Ações</strong>.</p>
+<p>O sistema exibirá a mensagem:</p>
+<p><em>“Confirma a exclusão do registro? Essa operação não poderá ser desfeita.”</em></p>
+<p>As opções disponíveis são:</p>
+<ul>
+<li><p><strong>OK</strong> – opção que ao ser acionada, confirma a exclusão do registro;</p></li>
+<li><p><strong>Cancelar</strong> – opção que ao ser acionada, cancela a operação e mantém o registro cadastrado.</p></li>
+</ul>
+<h3 id="observações">Observações</h3>
+<p>Na aba <strong>Informações adicionais</strong>, acesse o bloco <strong>Observações</strong> para visualizar e gerenciar as observações registradas para o imigrante.</p>
+<p><img src="img/acolhedor_25.png"></p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p>O bloco apresenta uma lista com as observações cadastradas, contendo:</p>
+<ul>
+<li><p><strong>Data</strong> – informa a data do registro da observação no cadastro do imigrante;</p></li>
+<li><p><strong>Responsável</strong> – informa o responsável pelo registro da observação;</p></li>
+<li><p><strong>Observação</strong> – informa a observação;</p></li>
+<li><p><strong>Ações</strong> – coluna que apresenta as opções:</p>
+<ul>
+<li><strong>Exclusão</strong> - opção que, ao ser acionada, exclui o registro da lista.</li>
+</ul></li>
+</ul>
+<h3 id="cadastrar-observações">Cadastrar Observações</h3>
+<p>Para <strong>adicionar</strong> uma nova observação ao cadastro do imigrante, acione a opção <strong>Cadastrar Observações.</strong></p>
+<p><img src="img/acolhedor_26.png"></p>
+<p>Na modal <strong>Observações</strong>, será exibido o campo:</p>
+<ul>
+<li><p><strong>Observação</strong> – informe a observação a ser registrada no cadastro do imigrante.</p></li>
+<li><p><strong>Enviar –</strong> opção que ao ser acionada, válida as informações preenchidas e conclui o cadastro.</p></li>
+<li><p><strong>Fechar</strong> – opção que ao ser acionada, fecha a modal sem salvar as informações inseridas, retornando o foco para à lista.</p></li>
+</ul>
+<h3 id="excluir-registro-6">Excluir registro</h3>
+<p>Para <strong>excluir</strong> um registro listado, acesse a opção <strong>Excluir</strong>, disponível na coluna <strong>Ações</strong>.</p>
+<p>O sistema exibirá a mensagem:</p>
+<p>“Confirma a exclusão do registro? Essa operação não poderá ser desfeita.”</p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p><strong>Com as opções disponíveis:</strong></p>
+<ul>
+<li><p><strong>OK</strong> – opção que ao ser acionada, confirma a exclusão do registro;</p></li>
+<li><p><strong>Cancelar</strong> – opção que ao ser acionada, cancela a operação e mantém o registro cadastrado.</p></li>
+</ul>
+<h3 id="alterações">Alterações</h3>
+<p>Na aba <strong>Informações adicionais</strong>, acesse o bloco <strong>Alterações</strong> para visualizar e gerenciar as observações registradas para o imigrante.</p>
+<p><img src="img/acolhedor_27.png"></p>
+<p>O bloco apresenta uma lista com as alterações cadastradas, contendo:</p>
+<ul>
+<li><p><strong>Tipo</strong> – informa o tipo de alteração registrada;</p></li>
+<li><p><strong>Status</strong> – informa o status da alteração;</p></li>
+<li><p><strong>Obs.</strong> – informa a observação registrada para o tipo de alteração;</p></li>
+<li><p><strong>Data</strong> – informa a data em que a alteração foi registrada;</p></li>
+<li><p><strong>Doc.</strong> – informa o documento vinculado ao registro, com possibilidade de download;</p></li>
+<li><p><strong>Ações</strong> – coluna que apresenta as opções:</p>
+<ul>
+<li><strong>Exclusão</strong> - opção que, ao ser acionada, exclui o registro da lista.</li>
+</ul></li>
+</ul>
+<h3 id="cadastrar-alterações">Cadastrar Alterações</h3>
+<p>Para <strong>adicionar</strong> uma nova escolaridade ao cadastro do imigrante, acione a opção <strong>Cadastrar Alterações.</strong></p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p><img src="img/acolhedor_28.png"></p>
+<p>Na modal <strong>Formulário</strong>, será exibido o campo:</p>
+<ul>
+<li><p><strong>Tipo Alteração</strong> – informe o tipo de alteração;</p></li>
+<li><p><strong>Observação</strong> – informe a observação referente a alteração;</p></li>
+<li><p><strong>Status</strong> – informe o status da alteração;</p></li>
+<li><p><strong>Documento</strong> – informe o documento referente a alteração.</p></li>
+</ul>
+<p>Ao final do preenchimento, utilize uma das opções abaixo:</p>
+<ul>
+<li><p><strong>Enviar</strong> – válida a informação preenchida e conclui o cadastro da alteração.</p></li>
+<li><p><strong>Fechar</strong> – fecha a modal sem salvar as informações inseridas, retornando o foco para à lista.</p></li>
+</ul>
+<h3 id="excluir-registro-7">Excluir registro</h3>
+<p>Para <strong>excluir</strong> um registro listado, acesse a opção <strong>Excluir</strong>, disponível na coluna <strong>Ações</strong>.</p>
+<p>O sistema exibirá a mensagem:</p>
+<p>“Confirma a exclusão do registro? Essa operação não poderá ser desfeita.”</p>
+<p><strong>Com as opções disponíveis:</strong></p>
+<ul>
+<li><p><strong>OK</strong> – opção que ao ser acionada, confirma a exclusão do registro;</p></li>
+<li><p><strong>Cancelar</strong> – opção que ao ser acionada, cancela a operação e mantém o registro cadastrado.</p></li>
+</ul>
+<h3 id="benefício-social">Benefício Social</h3>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p>Na aba <strong>Informações adicionais</strong>, acesse o bloco <strong>Benefício Social</strong> para visualizar e gerenciar os benefícios sociais registrados para o imigrante.</p>
+<p><img src="img/acolhedor_29.png"></p>
+<p>O bloco apresenta uma lista com os benefícios sociais cadastrados, contendo:</p>
+<ul>
+<li><p><strong>Benefício</strong> – informa o benefício social registrado;</p></li>
+<li><p><strong>Data registro</strong> – informa a data do registro;</p></li>
+<li><p><strong>Ações</strong> – coluna que apresenta as opções:</p>
+<ul>
+<li><strong>Exclusão</strong> - opção que, ao ser acionada, exclui o registro da lista.</li>
+</ul></li>
+</ul>
+<h3 id="cadastrar-observação">Cadastrar Observação</h3>
+<p>Para <strong>adicionar</strong> uma nova escolaridade ao cadastro do imigrante, acione a opção <strong>Cadastrar Benefícios.</strong></p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p><img src="img/acolhedor_30.png"></p>
+<p>Na modal <strong>Formulário</strong>, será exibido o campo:</p>
+<ul>
+<li><strong>Benefício Social</strong> – informe o benefício social a ser registrada.</li>
+</ul>
+<p>Ao final do preenchimento, utilize uma das opções abaixo:</p>
+<ul>
+<li><p><strong>Enviar</strong> – válida a informação preenchida e conclui o cadastro do benefício social.</p></li>
+<li><p><strong>Fechar</strong> – fecha a modal sem salvar as informações inseridas, retornando o foco para à lista.</p></li>
+</ul>
+<h3 id="excluir-registro-8">Excluir registro</h3>
+<p>Para <strong>excluir</strong> um registro listado, acesse a opção <strong>Excluir</strong>, disponível na coluna <strong>Ações</strong>.</p>
+<p>O sistema exibirá a mensagem:</p>
+<p><em>“Confirma a exclusão do registro? Essa operação não poderá ser desfeita.”</em></p>
+<p>As opções disponíveis são:</p>
+<ul>
+<li><p><strong>OK</strong> – opção que ao ser acionada, confirma a exclusão do registro;</p></li>
+<li><p><strong>Cancelar</strong> – opção que ao ser acionada, cancela a operação e mantém o registro cadastrado.</p></li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h2 id="aba-fotos">Aba Fotos</h2>
+<p>Na aba <strong>Fotos</strong>, visualize e gerencie a foto do imigrante.</p>
+<p><img src="img/acolhedor_31.png"></p>
+<p>A tela apresenta a foto do imigrante com as opções:</p>
+<ul>
+<li><p><strong>Ver</strong> – opção para visualizar a imagem/ foto;</p></li>
+<li><p><strong>Excluir</strong> – opção para excluir a imagem/ foto vinculada ao cadastro do imigrante;</p></li>
+<li><p><strong>Cadastrar fotos</strong> – opção para incluir ou substituir a imagem/ foto vinculada ao cadastro do imigrante.</p></li>
+</ul>
+<h3 id="cadastrar-fotos">Cadastrar fotos</h3>
+<p>Para <strong>adicionar</strong> uma nova foto ao cadastro do imigrante, acione a opção <strong>Cadastrar Fotos.</strong></p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p><img src="img/acolhedor_32.png"></p>
+<p>Na modal <strong>Formulário</strong>, será exibido o campo:</p>
+<ul>
+<li><strong>Capturar</strong> – após posicionamento adequado da pessoa, acione a opção <strong>Capturar</strong>.</li>
+</ul>
+<p>Após a captura da imagem, utilize uma das opções abaixo:</p>
+<ul>
+<li><p><strong>Salvar</strong> – válida a imagem e registra da foto no cadastro do imigrante;</p></li>
+<li><p><strong>Fechar</strong> – fecha a modal sem salvar a foto, retornando o foco para à aba.</p></li>
+</ul>
+<h3 id="excluir-foto">Excluir foto</h3>
+<p>Para <strong>excluir</strong> a foto do imigrante, clique no botão <strong>Excluir</strong>, o sistema exibirá a mensagem:</p>
+<p><em>“Confirma a exclusão do registro? Essa operação não poderá ser desfeita.”</em></p>
+<p>As opções disponíveis são:</p>
+<ul>
+<li><p><strong>OK</strong> – confirma a exclusão da foto;</p></li>
+<li><p><strong>Cancelar</strong> – cancela a operação e mantém a foto cadastrada.</p></li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Imigrante</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h2 id="aba-linha-do-tempo">Aba Linha do Tempo</h2>
+<p>Na aba <strong>Linha do Tempo</strong>, são exibidos, em ordem cronológica, todos os registros e intervenções realizados para o imigrante, incluindo alterações cadastrais e a evolução do processo de interiorização.</p>
+<p><img src="img/acolhedor_33.png"></p>
+</div>
+<hr>
+<div class="title">
+<svg width="1040" height="720" viewbox="0 0 1040 720" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" overflow="hidden" preserveaspectratio="none">
+    <defs>
+        <clippath id="clip0">
+            <rect x="0" y="0" width="100%" height="100%"></rect>
+        </clippath>
+    </defs>
+    <g clip-path="url(#clip0)">
+        <rect x="0" y="0" width="1040" height="720" fill="none" fill-opacity="0"></rect>
+        <path d="M70-36C70-100.065 116.786-152 174.5-152 232.214-152 279-100.065 279-36 279 28.065 232.214 80 174.5 80 116.786 80 70 28.065 70-36Z" fill="#C7D09D" fill-rule="evenodd"></path>
+        <path d="M367-109C367-244.862 485.421-355 631.5-355 777.579-355 896-244.862 896-109 896 26.862 777.579 137 631.5 137 485.421 137 367 26.862 367-109Z" fill="#396348" fill-rule="evenodd"></path>
+        <path d="M698-19.5C698-177.73 826.27-306 984.5-306 1142.73-306 1271-177.73 1271-19.5 1271 138.73 1142.73 267 984.5 267 826.27 267 698 138.73 698-19.5Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+        <path d="M-349-54C-349-174.95-229.012-273-81-273 67.0123-273 187-174.95 187-54 187 66.9503 67.0123 165-81 165-229.012 165-349 66.9503-349-54Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+        <path d="M117 868.5C117 737.885 232.958 632 376 632 519.042 632 635 737.885 635 868.5 635 999.115 519.042 1105 376 1105 232.958 1105 117 999.115 117 868.5Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+    </g>
+</svg>
+
+<div class="top">
+
+</div>
+<section id="processos" class="middle">
+<h1>Processos</h1>
+</section>
+<div class="bottom">
+
+</div>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Processos</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h2 id="aba-dados-do-processo">Aba Dados do Processo</h2>
+<p>Para <strong>cadastrar o processo de interiorização</strong>, acione o menu Processos e o submenu Cadastrar. O sistema apresenta o formulário dividido em abas com campos agrupados em seções para facilitar o preenchimento das informações.</p>
+<p><img src="img/acolhedor_34.png"></p>
+<p><em>Figura 1 – Tela inicial de cadastro do processo de interiorização.</em></p>
+<p>A aba Dados do Processo reúne as informações gerais da interiorização, incluindo a modalidade do processo, o receptor, a entidade responsável, a origem, o destino e a prioridade de atendimento.</p>
+<p>A tela <strong>Cadastrar Processo</strong> apresenta o formulário dividido por com os campos:</p>
+<ul>
+<li><p><strong>Classificação -</strong> campo que informa a classificação atribuída pelo sistema, conforme critérios internos. O operador não deve preencher este campo manualmente.</p></li>
+<li><p><strong>Receptor -</strong> campo para informar o receptor do imigrante (pessoa, família, instituição ou ponto de acolhimento) no destino vinculado ao processo. Caso o receptor ainda não esteja cadastrado, utilize a opção Cadastrar novo receptor.</p></li>
+<li><p><strong>Tipo de processo -</strong> campo para informar a modalidade da interiorização. Podem ser apresentadas as opçõe:</p>
+<ul>
+<li>Institucional (Inst);</li>
+<li>Reunião Social (RS);</li>
+<li>Reunificação Familiar (RF);</li>
+<li>Sociedade Civil (SC1);</li>
+<li>Vaga de Emprego Sinalizado (VES).</li>
+</ul></li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Processos</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<ul>
+<li><p><strong>Vaga (VES) -</strong> campo para detalhar a vaga quando a modalidade envolver emprego sinalizado.</p></li>
+<li><p><strong>Entidade -</strong> campo para informa o órgão, agência ou a organização responsável /associada ao processo (como ACNUR, ADRA, OIM, COTER, FT Log Hum RR, Ministério da Cidadania e entidades religiosas ou sociais).</p></li>
+</ul>
+<h3 id="origem-e-destino">Origem e destino</h3>
+<ul>
+<li><p><strong>Cidade destino -</strong> campo para informar o município e a unidade federativa para onde o imigrante será interiorizado.</p></li>
+<li><p><strong>Origem do processo -</strong> campo para informar a localidade de origem administrativa do processo. Opções possíveis:</p>
+<ul>
+<li>Assis Brasil – AC;</li>
+<li>Boa Vista – RR;</li>
+<li>Manaus – AM;</li>
+<li>Pacaraima – RR;</li>
+<li>Rio Branco – AC.</li>
+</ul></li>
+<li><p><strong>Local de embarque -</strong> campo para informar o ponto de partida da viagem. A origem administrativa e o local físico de embarque podem coincidir ou ser diferentes.</p></li>
+<li><p><strong>Abrigo de origem -</strong> campo para informar o abrigo em que o imigrante está acolhido antes da interiorização.</p></li>
+<li><p><strong>Prioridade -</strong> campo para informar se o processo deve receber tratamento prioritário.</p></li>
+<li><p><strong>Salvar rascunho</strong> - opção que, ao ser acionada, salva os registros informados. O processo ficará disponível na lista para continuidade e, quando reaberto, apresentará os dados já preenchidos para edição.</p></li>
+<li><p><strong>Fechar</strong> - opção que, ao ser acionada, cancela a ação e fecha a janela.</p></li>
+</ul>
+<p>Para iniciar formalmente a tramitação, selecione INICIADO. O sistema poderá solicitar o preenchimento ou a confirmação do teto, que representa um limite orçamentário, de vagas ou de capacidade operacional aplicado ao processo.</p>
+<blockquote>
+<p><strong>Atenção:</strong> Depois de informar o teto e confirmar a operação, o status poderá mudar de Rascunho para Iniciado, permitindo o encaminhamento para as etapas de revisão.</p>
+</blockquote>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Processos</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h2 id="aba-participantes">Aba Participantes</h2>
+<p>Na aba <strong>Participantes</strong>, é realizado o vínculo dos imigrantes beneficiários ao processo de interiorização, bem como o envio dos documentos necessários.</p>
+<p><img src="img/acolhedor_35.png"></p>
+<p><em>Figura 2 – Aba Participantes do processo.</em></p>
+<p>Para vincular o imigrante ao processo de interiorização, acione a opção Incluir Imigrante. O sistema apresenta a janela para realizar a pesquisa do imigrante por meio do CPF, nome ou número de registro.</p>
+<p>Os imigrantes vinculados ao processo serão listados por:</p>
+<ul>
+<li><p><strong>Número sequencial</strong> - coluna que informa a sequência de vínculo ao processo.</p></li>
+<li><p><strong>Participante -</strong> coluna que informa o documento e nome completo do imigrante.</p></li>
+<li><p><strong>Relação familiar</strong> - coluna que informa a posição ocupada pelo imigrante no grupo familiar (receptor, cônjuge ou filho).</p></li>
+<li><p><strong>Ações - coluna que apresenta os ícones de ações possíveis.</strong></p>
+<ul>
+<li><strong>Enviar documentos</strong> - opção que, ao ser acionada, possibilita o upload do documento a ser anexado ao processo de interiorização.</li>
+</ul></li>
+</ul>
+<h3 id="upload-do-documento">Upload do documento</h3>
+<p>Para <strong>anexar um documento ao processo de internalização</strong>, acione a opção <strong>Enviar documentos</strong> na coluna ações.</p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Processos</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p><img src="img/acolhedor_36.png"></p>
+<p>Na janela exibida (modal), confira o nome do participante e selecione o tipo de documento correspondente. Selecione o arquivo desejado em seu dispositivo. O arquivo deve atender ao requisitos:</p>
+<ul>
+<li><p><strong>Formatos aceitos:</strong> JPEG, JPG, PNG ou PDF.</p></li>
+<li><p><strong>Tamanho máximo:</strong> 5 MB.</p></li>
+</ul>
+<h2 id="aba-observações">Aba Observações</h2>
+<p>Para <strong>consultar as observações</strong> cadastras para o processo, acione a aba <strong>Observação</strong>.</p>
+<p><img src="img/acolhedor_37.png"></p>
+<p><strong>Lista composta pelas colunas:</strong></p>
+<ul>
+<li><strong>Número sequencial</strong> - coluna que apresenta a sequência de cadastro do registro.</li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Processos</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<ul>
+<li><p><strong>Observação</strong> - coluna que apresenta a observação.</p></li>
+<li><p><strong>Autor</strong> - coluna que informa o nome do responsável pelo registro.</p></li>
+<li><p><strong>Data</strong> - coluna que informa a data e hora em que a observação foi inserida no processo.</p></li>
+</ul>
+<h3 id="cadastrar-observação-1">Cadastrar Observação</h3>
+<p>Para <strong>adicionar uma observação</strong> ao processo, acione a opção <strong>Incluir observação,</strong> o sistema apresenta a janela (modal) formulário.</p>
+<p><img src="img/acolhedor_38.png"></p>
+<p><em>Figura 4 – Formulário de inclusão de observação.</em></p>
+<p>A janela <strong>Formulário</strong>, contém os seguintes dados:</p>
+<ul>
+<li><p>Texto da Observação - campo para registrar a observação;</p></li>
+<li><p>Enviar – opção que, ao ser acionada, salva o registro e atualiza a lista.</p></li>
+<li><p>Fechar – opção que, ao ser acionada, cancela a ação e fecha a janela.</p></li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Processos</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h2 id="aba-histórico">Aba Histórico</h2>
+<p>A aba Histórico <strong>apresenta o registro cronológico das ações</strong> realizadas no processo e funciona como instrumento de acompanhamento da tramitação.</p>
+<p><img src="img/acolhedor_39.png"></p>
+<p><em>Figura 5 – Registro do histórico do processo.</em></p>
+<ul>
+<li><p><strong>Data –</strong> coluna que apresenta a data e hora da ação no formato DD/MM/AAAA HH:MM:SS.</p></li>
+<li><p><strong>Status -</strong> coluna que apresenta a situação do processo no momento da ação.</p></li>
+<li><p><strong>Observação -</strong> coluna que apresenta a descrição automática da ação realizada.</p></li>
+<li><p><strong>Responsável -</strong> coluna que apresenta o nome do usuário que executou a operação.</p></li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Processos</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h2 id="aba-pendências">Aba Pendências</h2>
+<p>Para <strong>consultar as pendências</strong> cadastras para o processo, acione a aba <strong>Pendência</strong>.</p>
+<p><strong>Lista composta pelas colunas:</strong></p>
+<ul>
+<li><p><strong>Número sequencial</strong> - coluna que apresenta a sequência de cadastro do registro.</p></li>
+<li><p><strong>Observação</strong> - coluna que apresenta a observação.</p></li>
+<li><p><strong>Autor</strong> - coluna que informa o nome do responsável pelo registro.</p></li>
+<li><p><strong>Data</strong> - coluna que informa a data e hora em que a observação foi inserida no processo.</p></li>
+</ul>
+<p>Para incluir uma pendência, selecione o botão verde INCLUIR PENDÊNCIA e descreva a questão apresentada. A tabela exibirá a descrição da pendência, o status atual e as ações disponíveis.</p>
+<p>Na coluna Ações, selecione RESOLVER para marcar a pendência como solucionada ou para atualizar a sua situação.</p>
+<h3 id="cadastrar-pendência">Cadastrar Pendência</h3>
+<p>Para <strong>adicionar uma pendência</strong> ao processo, acione a opção <strong>Incluir Pendência,</strong> o sistema apresenta a janela (modal) formulário.</p>
+<p><img src="img/acolhedor_40.png"></p>
+<p><em>Figura 6 – Formulário de inclusão de pendência.</em></p>
+<p>A janela <strong>Formulário</strong>, contém os seguintes dados:</p>
+<ul>
+<li>Descreva a Pendência - campo para registrar a pendência;</li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Processos</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<ul>
+<li><p>Enviar – opção que, ao ser acionada, salva o registro e atualiza a lista.</p></li>
+<li><p>Fechar – opção que, ao ser acionada, cancela a ação e fecha a janela.</p></li>
+</ul>
+<p>Antes de encaminhar o processo para as próximas etapas, verifique se os critérios documentais mínimos foram atendidos.</p>
+<p>Para o <strong>beneficiário</strong>, devem ser apresentados pelo menos 2 dos 3 documentos a seguir:</p>
+<ul>
+<li><p>Documento de identificação ou de regularização migratória - Carteira de Registro Nacional Migratório, Protocolo de Solicitação de Refúgio ou Protocolo de Requerimento de Residência.</p></li>
+<li><p>CPF.</p></li>
+<li><p>Cartão de vacinação, incluindo Tríplice Viral e Febre Amarela.</p></li>
+</ul>
+<p>Para o <strong>receptor</strong>, devem ser apresentados pelo menos 3 dos 4 documentos exigidos pelo sistema, considerando a documentação aplicável ao caso:</p>
+<ul>
+<li><p>Documento de identificação. Para brasileiro, RG, CNH ou carteira profissional. Para estrangeiro, Carteira de Registro Nacional Migratório, Protocolo de Refúgio ou Protocolo de Residência.</p></li>
+<li><p>Termo de Compromisso, também identificado como Declaración de Consentimiento y Responsabilidad.</p></li>
+<li><p>Comprovante de residência, como fatura, contrato de aluguel ou declaração de residência.</p></li>
+</ul>
+<blockquote>
+<p><strong>Importante:</strong> Somente depois de cumprir os critérios documentais mínimos o processo poderá ser encaminhado para as próximas etapas de tramitação.</p>
+</blockquote>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Processos</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h2 id="tramitação-do-processo">Tramitação do processo</h2>
+<p>Depois da inicialização correta, a tela Dados do Processo exibirá a mensagem “Registro criado com sucesso!”. O cabeçalho passará a mostrar o número do processo e o status Iniciado.</p>
+<p><img src="img/acolhedor_41.png"></p>
+<p><em>Figura 7 – Tela do processo com as ações de tramitação.</em></p>
+<p>A tela Processo apresenta as ações:</p>
+<ul>
+<li><p>Arquivar - O botão ARQUIVAR encerra um processo que não seguirá adiante, por motivo de desistência, reprovação, perda de interesse ou outra razão administrativa. O processo deixará de tramitar, permanecerá disponível para consulta histórica e não poderá continuar no fluxo de interiorização.</p></li>
+<li><p>Rev.&nbsp;Documental - opção encaminha o processo para a equipe responsável pela conferência dos documentos anexados dos beneficiários e do receptor. O sistema apresenta mensagem de confirmação, com as opções Confirmar e Cancelar.</p></li>
+<li><p>Retornar - opção que retorna o processo para correções, complementação de documentos, ajuste de informações ou solução de pendências. Ao acionar a opção, o sistema apresenta a janela observação, para registro do motivo da devolução</p></li>
+<li><p>Rev.&nbsp;Agência - opção que encaminha o processo para a análise da entidade ou do organismo responsável pela interiorização.</p></li>
+<li><p>Rev.&nbsp;Final (FT) - opção que encaminha o processo para a revisão final pela Força-Tarefa (FT).</p></li>
+<li><p><strong>Apoio Social</strong> - opção que encaminha o processo para a etapa de apoio social, quando houver necessidade de avaliação ou providên</p></li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Processos</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<ul>
+<li><p>Ag. FFT - opção que encaminha o processo para a etapa de análise ou acompanhamento pela estrutura responsável da Força-Tarefa. Utilize essa opção somente quando o processo estiver na fase correspondente do fluxo e após conferir os dados e documentos.</p></li>
+<li><p>Encerrar - opção que finaliza o processo de interiorização depois do preenchimento das informações necessárias, incluindo os dados de embarque. Para concluir a operação, é obrigatório informar a Data Interiorização (Viagem). Essa data deve ser preenchida no formato aceito pelo sistema. Enquanto o campo estiver vazio ou inválido, será exibida uma mensagem de erro e o processo não poderá ser encerrado. Depois de encerrado, o processo não permitirá novas alterações nos campos principais. O sistema manterá os dados consolidados e o histórico para consulta.</p></li>
+<li><p>Cancelar interiorização - opção que cancela a interiorização e registra que a viagem ou o processo de interiorização do grupo não será realizado. O sistema apresentar a janela para justificativa do cancelamento.</p></li>
+<li><p>Salvar – opção que salva as informações preenchidas ou alteradas e mantém o status atual do processo.</p></li>
+</ul>
+<p>Quando o status aparece como Interiorizado na lista de Processos de Interiorização, significa que as etapas obrigatórias foram concluídas e que o processo foi finalizado no sistema Acolhedor. O registro permanecerá disponível para consulta e controle histórico.</p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Processos</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h2 id="consultar-processo">Consultar Processo</h2>
+<p>Para <strong>consultar o processo</strong>, acione o menu <strong>Processos</strong> e o submenu <strong>Pesquisar</strong>. A tela apresenta campos de filtro que permitem localizar um ou mais registros de acordo com os critérios informados.</p>
+<p><img src="img/acolhedor_42.png"></p>
+<p><em>Figura 9 – Tela de consulta e pesquisa de processos.</em></p>
+<p>Preencha os campos conforme as informações que deseja consultar:</p>
+<ul>
+<li><p><strong>Nº do processo -</strong> campo para informar o número do processo desejado.</p></li>
+<li><p><strong>Nome do beneficiário -</strong> campo para informar a nome do beneficiário/ imigrante vinculado.</p></li>
+<li><p><strong>CPF do beneficiário -</strong> campo para informar o CPF do beneficiário/ imigrante.</p></li>
+<li><p><strong>Receptador -</strong> campo para informar o receptador responsável pelo processo.</p></li>
+<li><p><strong>Período iniciando em / Terminado em -</strong> campo para informar o intervalo de datas de início e de finalização.</p></li>
+<li><p><strong>Tipo de processo -</strong> campo para informar o tipo ou a fase do processo. As opções são:</p>
+<ul>
+<li>Institucional;</li>
+<li>Reunião Social;</li>
+<li>Reunificação Familiar;</li>
+<li>Sociedade Civil;</li>
+<li>Sociedade Civil Simplificado;</li>
+<li>Vagas de Emprego Sinalizado.</li>
+</ul></li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Processos</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<ul>
+<li><p><strong>Origem do processo -</strong> campo para informar a localidade de origem. As opções são:</p>
+<ul>
+<li>Assis Brasil – AC;</li>
+<li>Boa Vista – RR;</li>
+<li>Manaus – AM;</li>
+<li>Pacaraima – RR;</li>
+<li>Rio Branco – AC.</li>
+</ul></li>
+<li><p><strong>Entidade apoiadora -</strong> campo para informar a entidade associada ao processo.</p></li>
+<li><p><strong>Região do processo -</strong> campo para informar a região relacionada. As opções são:</p>
+<ul>
+<li>Norte;</li>
+<li>Nordeste;</li>
+<li>Centro-Oeste;</li>
+<li>Sudeste;</li>
+<li>Sul;</li>
+<li>Não identificado.</li>
+</ul></li>
+<li><p><strong>Estado (UF) do processo -</strong> campo para informar a unidade federativa.</p></li>
+<li><p><strong>Cidade do processo -</strong> campo para informar a cidade do processo.</p></li>
+<li><p><strong>Abrigo do ponto focal -</strong> campo para informar o abrigo.</p></li>
+<li><p><strong>Responsável pelo cadastro -</strong> campo para informar o usuário responsável pelo registro.</p></li>
+<li><p><strong>Status do processo -</strong> campo para informar a situação atual. As opções são:</p>
+<ul>
+<li>Retornado;</li>
+<li>Apoio Social;</li>
+<li>Embarque;</li>
+<li>Arquivado;</li>
+<li>Rev.&nbsp;Documental;</li>
+<li>Rev.&nbsp;Final;</li>
+<li>Rev.&nbsp;Agência;</li>
+<li>FFT;</li>
+<li>Interiorização;</li>
+<li>Rascunho;</li>
+<li>Iniciado.</li>
+</ul></li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Processos</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<ul>
+<li><p><strong>Classificação -</strong> campo para informar a classificação do processo. As opções são:</p>
+<ul>
+<li>Não classificado;</li>
+<li>Verde (fácil resolução);</li>
+<li>Amarelo (média resolução);</li>
+<li>Vermelho (difícil resolução).</li>
+</ul></li>
+<li><p><strong>Cancelar</strong> – opção que, ao ser acionada, realiza a busca do(s) cadastro(s) do(s) imigrante(s), de acordo com o(s) parâmetro(s) informado(s).</p></li>
+<li><p><strong>Limpar</strong> – opção que, ao ser acionada, limpa as informações preenchidas e permanece na mesma tela;</p></li>
+</ul>
+<p><strong>Orientação sobre o período:</strong> O intervalo máximo permitido para a pesquisa é de 1 ano. Altere as datas dentro desse intervalo de acordo com a necessidade da consulta.</p>
+<h2 id="processos-por-grau-de-dificuldade-de-resolução">Processos por grau de dificuldade de resolução</h2>
+<p>Para c<strong>onsultar os indicadores</strong> da operação, acione o menu Processos e o submenu Indicador. O sistema apresenta os processos agrupados por:</p>
+<ul>
+<li><p>Grau de dificuldade de resolução após a interiorização.</p></li>
+<li><p>Por região e estado.</p></li>
+</ul>
+<p>A visualização principal pode ser alternada por gráfico circular ou gráfico de pizza/donut, que demonstra a proporção de ocorrências por região.</p>
+<p><img src="img/acolhedor_43.png"></p>
+<p><em>Figura 10 – Painel de indicadores por região.</em></p>
+<p>O indicador é composto por:</p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Processos</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<ul>
+<li><p><strong>Gráfico circular -</strong> apresenta a participação percentual das ocorrências pós-interiorização por região.</p></li>
+<li><p><strong>Legenda e rótulos -</strong> identificam as regiões representadas no gráfico.</p></li>
+<li><p><strong>Indicador de data e versão -</strong> informa a data do relatório e a versão do módulo, quando disponível.</p></li>
+</ul>
+<p>As regiões apresentadas podem incluir Norte, Nordeste, Centro-Oeste, Sudeste, Sul e Não informado.</p>
+<h3 id="comportamento-e-interação">Comportamento e interação</h3>
+<p>A visualização permite identificar rapidamente qual região concentra o maior percentual de ocorrências. Quando disponível, ao posicionar o cursor sobre uma fatia, o sistema poderá apresentar o percentual e o número absoluto de ocorrências.</p>
+<p>Quando houver recurso de filtro ou detalhamento, o usuário poderá selecionar uma região para consultar os processos correspondentes. A legenda deve ser observada para relacionar corretamente cada cor à respectiva região.</p>
+</div>
+<hr>
+<div class="title">
+<svg width="1040" height="720" viewbox="0 0 1040 720" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" overflow="hidden" preserveaspectratio="none">
+    <defs>
+        <clippath id="clip0">
+            <rect x="0" y="0" width="100%" height="100%"></rect>
+        </clippath>
+    </defs>
+    <g clip-path="url(#clip0)">
+        <rect x="0" y="0" width="1040" height="720" fill="none" fill-opacity="0"></rect>
+        <path d="M70-36C70-100.065 116.786-152 174.5-152 232.214-152 279-100.065 279-36 279 28.065 232.214 80 174.5 80 116.786 80 70 28.065 70-36Z" fill="#C7D09D" fill-rule="evenodd"></path>
+        <path d="M367-109C367-244.862 485.421-355 631.5-355 777.579-355 896-244.862 896-109 896 26.862 777.579 137 631.5 137 485.421 137 367 26.862 367-109Z" fill="#396348" fill-rule="evenodd"></path>
+        <path d="M698-19.5C698-177.73 826.27-306 984.5-306 1142.73-306 1271-177.73 1271-19.5 1271 138.73 1142.73 267 984.5 267 826.27 267 698 138.73 698-19.5Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+        <path d="M-349-54C-349-174.95-229.012-273-81-273 67.0123-273 187-174.95 187-54 187 66.9503 67.0123 165-81 165-229.012 165-349 66.9503-349-54Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+        <path d="M117 868.5C117 737.885 232.958 632 376 632 519.042 632 635 737.885 635 868.5 635 999.115 519.042 1105 376 1105 232.958 1105 117 999.115 117 868.5Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+    </g>
+</svg>
+
+<div class="top">
+
+</div>
+<section id="usuários-do-sistema" class="middle">
+<h1>Usuários do Sistema</h1>
+</section>
+<div class="bottom">
+
+</div>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Usuários do Sistema</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h2 id="usuários-e-grupos">Usuários e Grupos</h2>
+<p>No menu <strong>Manutenção</strong>, acesse o submenu <strong>Usuários e Grupos</strong> para visualizar e gerenciar todos os usuários cadastrados no sistema.</p>
+<p><img src="img/acolhedor_44.png"></p>
+<p>A tela apresenta uma lista com as principais informações de cada usuário:</p>
+<ul>
+<li><p><strong>Nome</strong> – informa o nome completo do usuário.</p></li>
+<li><p><strong>E-mail</strong> – informa o endereço de e-mail do usuário.</p></li>
+<li><p><strong>CPF</strong> – informa o número do CPF utilizado para login.</p></li>
+<li><p><strong>Perfil</strong> – informa o perfil/ nível de acesso atribuído no sistema.</p></li>
+<li><p><strong>Órgão</strong> – informa o órgão ou instituição de origem do usuário.</p></li>
+<li><p><strong>Status</strong> – informa a situação do cadastro (inativo ou ativo).</p></li>
+<li><p><strong>Data de cadastro</strong> – informa quando o usuário foi incluído no sistema.</p></li>
+<li><p><strong>Último acesso</strong> – indica a data e hora do último login realizado.</p></li>
+<li><p><strong>Ações</strong> – apresenta ícones que permitem executar funções rápidas, como <strong>Editar</strong> dados ou <strong>Bloquear</strong> o usuário.</p></li>
+<li><p>Esse espaço foi pensado para oferecer uma visão clara e objetiva de todos os acessos cadastrados, facilitando tanto a consulta quanto a administração dos usuários do sistema.</p></li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Usuários do Sistema</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h2 id="cadastrar-usuário">Cadastrar Usuário</h2>
+<p>Para <strong>adicionar</strong> um novo usuário ao sistema, acione o botão <strong>Novo</strong>.</p>
+<p><img src="img/acolhedor_45.png"></p>
+<p>Na tela <strong>Cadastrar Usuário</strong>, você encontrará os seguintes campos e opções:</p>
+<ul>
+<li><p><strong>Nome completo</strong> – campo para informa o nome completo do usuário.</p></li>
+<li><p><strong>Guerra/ Apelido</strong> – campo para informar o nome de guerra<strong>/</strong> apelido do usuário, caso aplicável.</p></li>
+<li><p><strong>E-mail</strong> – campo para informar o endereço de e-mail do usuário.</p></li>
+<li><p><strong>Tratamento/ Posto Grad</strong> – campo para informar a patente ou forma de tratamento do usuário.</p></li>
+<li><p><strong>Local/ Órgão</strong> – campo para informar o local/ órgão de origem do usuário.</p></li>
+<li><p><strong>Telefone</strong> – campo para informar o número de telefone do usuário.</p></li>
+<li><p><strong>CPF</strong> – campo para informar o número do CPF do usuário.</p></li>
+<li><p><strong>Data Nasc</strong> – campo para informar a data de nascimento do usuário.</p></li>
+<li><p><strong>Senha</strong> – campo para informar a senha temporária de acesso ao sistema.</p></li>
+<li><p><strong>Confirmação</strong> – campo para repetir a senha temporária para confirmação.</p></li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Usuários do Sistema</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<ul>
+<li><strong>Perfil</strong> – campo para informa o perfil/ nível de acesso que o usuário terá no sistema.
+<ul>
+<li>Admin;</li>
+<li>Chefe;</li>
+<li>Processos;</li>
+<li>Revisão;</li>
+<li>Agência;</li>
+<li>Logística;</li>
+<li>Auditor;</li>
+<li>Revisão Final;</li>
+<li>Apoio social;</li>
+<li>Cadastro;</li>
+<li>Consulta.</li>
+</ul></li>
+</ul>
+<p>Ao final, você pode escolher entre:</p>
+<ul>
+<li><p><strong>Cancelar</strong> – opção que ao ser acionada, descarta os dados informados e retorna à lista de usuários.</p></li>
+<li><p><strong>Salvar</strong> – opção que ao ser acionada, válida os dados preenchidos e conclui o cadastro do usuário no sistema.</p></li>
+</ul>
+<p>Essa funcionalidade foi criada para tornar o processo de cadastro simples e objetivo, garantindo que cada usuário tenha o nível de acesso adequado e seguro.</p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Usuários do Sistema</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h2 id="editar-cadastro-de-usuário">Editar Cadastro de Usuário</h2>
+<p>Para <strong>atualizar</strong> as informações de um usuário já cadastrado ou <strong>moderar</strong> uma solicitação de acesso, acione o ícone <strong>Editar</strong> na coluna <strong>Ações</strong>.</p>
+<p>Na tela <strong>Editar Cadastro do Usuário</strong>, você poderá visualizar e alterar os seguintes campos:</p>
+<ul>
+<li><p><strong>Nome completo</strong> – campo para informa o nome completo do usuário.</p></li>
+<li><p><strong>Guerra/ Apelido</strong> – campo para informar o nome de guerra<strong>/</strong> apelido do usuário, caso aplicável.</p></li>
+<li><p><strong>E-mail</strong> – campo para informar o endereço de e-mail do usuário.</p></li>
+<li><p><strong>Tratamento/ Posto Grad</strong> – campo para informar a patente ou forma de tratamento do usuário.</p></li>
+<li><p><strong>Local/ Órgão</strong> – campo para informar o local/ órgão de origem do usuário.</p></li>
+<li><p><strong>Telefone</strong> – campo para informar o número de telefone do usuário.</p></li>
+<li><p><strong>CPF</strong> – campo para informar o número do CPF do usuário.</p></li>
+<li><p><strong>Data Nasc</strong> – campo para informar a data de nascimento do usuário.</p></li>
+<li><p><strong>Senha</strong> – campo para informar a senha temporária de acesso ao sistema.</p></li>
+<li><p><strong>Confirmação</strong> – campo para repetir a senha temporária para confirmação.</p></li>
+<li><p><strong>Perfil</strong> – campo para informa o perfil/ nível de acesso que o usuário terá no sistema.</p></li>
+</ul>
+<p>Ao final, você pode escolher entre:</p>
+<ul>
+<li><p><strong>Cancelar</strong> – opção que ao ser acionada, descarta as alterações realizadas e retorna à lista de usuários.</p></li>
+<li><p><strong>Salvar</strong> – opção que ao ser acionada, válida os dados informados e aplica as alterações no cadastro do usuário.</p></li>
+</ul>
+<p>Essa funcionalidade foi desenvolvida para simplificar o processo de edição, permitindo ajustes rápidos e seguros nos dados dos usuários, e possibilitar a análise da solicitação de acesso realizada externamente, atribuindo perfil equivalente.</p>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Usuários do Sistema</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<h2 id="cadastre-se-no-acolhedor">Cadastre-se no Acolhedor</h2>
+<p>Para <strong>solicitar acesso</strong> ao sistema, acesse a url <a href="https://homol.acolhedor.mds.redes.unb.br/">https://homol.acolhedor.mds.redes.unb.br/</a></p>
+<p>e acione o botão <strong>Cadastre-se no Acolhedor</strong>.</p>
+<p><img src="img/acolhedor_46.png"></p>
+<p>Na tela <strong>Formulário de registro</strong>, você poderá preencher as informações necessárias para solicitar acesso ao sistema.</p>
+<p>Os campos disponíveis são:</p>
+<ul>
+<li><p><strong>Nome</strong> – campo para informa o nome completo do usuário; <em>(campo obrigatório)</em></p></li>
+<li><p><strong>Posto Grad/ Tratamento</strong> – campo para informar a patente ou forma de tratamento do usuário; <em>(campo obrigatório)</em></p></li>
+<li><p><strong>Órgão/ Local</strong> – campo para informar o local/ órgão de origem do usuário;</p></li>
+<li><p><strong>CPF</strong> – campo para informar o número do CPF do usuário. Preenchimento obrigatório; <em>(campo obrigatório)</em></p></li>
+<li><p><strong>Telefone</strong> – campo para informar o número de telefone do usuário;</p></li>
+<li><p><strong>E-mail</strong> – campo para informar o endereço de e-mail do usuário; <em>(campo obrigatório)</em></p></li>
+<li><p><strong>Senha</strong> – campo para informar a senha temporária de acesso ao sistema. Preenchimento obrigatório; <em>(campo obrigatório)</em></p></li>
+<li><p><strong>Confirmação</strong> – campo para repetir a senha temporária para confirmação. Preenchimento obrigatório; <em>(campo obrigatório)</em></p></li>
+<li><p><strong>Declaro estar de acordo com os Termo de Uso e Política de privacidade</strong> – campo para informar o aceite o termo de uso e política de privacidade; <em>(campo obrigatório)</em></p></li>
+</ul>
+</div>
+<hr>
+<div class="page-2col">
+<div class="header">
+<div class="left">
+
+</div>
+<div class="right">
+<div class="right-left">
+<p>Usuários do Sistema</p>
+</div>
+<div class="right-right">
+<p>Dezembro 2026</p>
+</div>
+</div>
+</div>
+<p>Ao final, você pode escolher entre:</p>
+<ul>
+<li><p><strong>Cadastrar</strong> – opção que ao ser acionada, válida os dados preenchidos e conclui o cadastro da solicitação de acesso ao sistema.</p></li>
+<li><p><strong>Descartar</strong> – opção que ao ser acionada, descarta os dados informados e retorna à tela inicial de login.</p></li>
+</ul>
+<p>Essa funcionalidade foi criada para tornar o primeiro acesso ao sistema mais simples, seguro e ágil.</p>
+<p>As <strong>solicitações de acesso ao Sistema Acolhedor</strong> são registradas inicialmente <strong>sem perfil definido</strong> e com <strong>status “Inativo”</strong>. Após o envio, o cadastro ficará <strong>aguardando análise e aprovação do administrador</strong>, que definirá o perfil de acesso apropriado antes da liberação do uso.</p>
+</div>
+<hr>
+<div class="title back-cover">
+<svg width="1040" height="720" viewbox="0 0 1040 720" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" overflow="hidden" preserveaspectratio="none">
+    <defs>
+        <clippath id="clip0">
+            <rect x="0" y="0" width="100%" height="100%"></rect>
+        </clippath>
+    </defs>
+    <g clip-path="url(#clip0)">
+        <rect x="0" y="0" width="1040" height="720" fill="none" fill-opacity="0"></rect>
+        <path d="M70-36C70-100.065 116.786-152 174.5-152 232.214-152 279-100.065 279-36 279 28.065 232.214 80 174.5 80 116.786 80 70 28.065 70-36Z" fill="#C7D09D" fill-rule="evenodd"></path>
+        <path d="M367-109C367-244.862 485.421-355 631.5-355 777.579-355 896-244.862 896-109 896 26.862 777.579 137 631.5 137 485.421 137 367 26.862 367-109Z" fill="#396348" fill-rule="evenodd"></path>
+        <path d="M698-19.5C698-177.73 826.27-306 984.5-306 1142.73-306 1271-177.73 1271-19.5 1271 138.73 1142.73 267 984.5 267 826.27 267 698 138.73 698-19.5Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+        <path d="M-349-54C-349-174.95-229.012-273-81-273 67.0123-273 187-174.95 187-54 187 66.9503 67.0123 165-81 165-229.012 165-349 66.9503-349-54Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+        <path d="M-133 651C-133 490.285-4.28186 360 154.5 360 313.282 360 442 490.285 442 651 442 811.715 313.282 942 154.5 942-4.28186 942-133 811.715-133 651Z" stroke="#B47C4D" stroke-width="2" stroke-miterlimit="8" fill="none" fill-rule="evenodd"></path>
+    </g>
+</svg>
+
+<div class="top">
+
+</div>
+<div class="middle">
+
+</div>
+<div class="bottom">
+<div class="logo">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img src="img/logos.png"></p>
+<figcaption>logos</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+
+
+
+
+</body></html>
